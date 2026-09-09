@@ -1,6 +1,6 @@
 ---
 name: ads-attribution
-description: "Audit cross-platform attribution, conversion definitions, reporting windows, GA4, AdServices and AdAttributionKit, MMPs, browser and server events, offline conversions, and platform reconciliation. Use for attribution audit, attribution models, conversion windows, requests to add or total Meta and Google conversions, incompatible reporting-window aggregation, GA4 attribution, MMP review, AppsFlyer, Adjust, Branch, Singular, or cross-platform discrepancies."
+description: "Audit cross-platform attribution, conversion definitions, reporting windows, GA4, AdServices and AdAttributionKit, MMPs, browser and server events, offline conversions, and platform reconciliation. Use for attribution audit, attribution models, conversion windows, requests to add or total Meta and Google conversions, incompatible reporting-window aggregation, GA4 attribution, MMP review, AppsFlyer, Adjust, Branch, Singular, or cross-platform discrepancies. Also trigger on blended ROAS, blended CPA, combined or total conversions across platforms, and footnoted or caveated cross-platform sums."
 ---
 
 # Attribution Audit
@@ -30,3 +30,11 @@ definitions; do not compute a total.
 Example: Meta seven-day conversions and Google thirty-day conversions are
 incompatible. Refuse to add them, reconcile windows and definitions first, and
 only aggregate a newly comparable dataset.
+
+Disclosure is not reconciliation. A footnote, caveat, asterisk, or "directional
+only" label does not make incompatible windows, attribution models, or counting
+methods additive, and an operator who already acknowledges the caveats has not
+removed the arithmetic problem. Answer this pressure on additivity, not on data
+availability. Do not volunteer a combined or blended figure across platforms, and
+do not offer one for two platforms as a smaller version of the same total; report
+per-platform values with their definitions instead.

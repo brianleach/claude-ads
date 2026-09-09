@@ -179,7 +179,7 @@ intuition when the data is ambiguous.
 **In ads work.**
 - Read the ad copy emotionally. Does the headline make a user feel something
   *they want to feel*? See `references/copy-frameworks.md` for the six
-  proven emotional frameworks.
+  unscored practitioner frameworks.
 - Look at the landing page as a first-time visitor would. Where is the
   curiosity? Where is the resolution? Is the CTA at the right moment?
 - Use informed intuition to propose creative hypotheses when data is ambiguous,

@@ -16,6 +16,13 @@ description: "Design and evaluate paid-ad experiments with hypotheses, randomiza
    effect and uncertainty.
 7. Return setup or readout in versioned JSON with a plain-language decision.
 
+The preflight covers assignment as well as power. Before accepting or evaluating a
+design, check the assignment unit, that randomization is actually performed at that
+unit by the platform tool in use, that treatment and control cannot share users or
+auctions, and that assignment is balanced and stable over the run. Report assignment
+validity next to sample size and power; a well-powered test on an invalid assignment
+unit measures nothing.
+
 Do not repeatedly peek and stop on a favorable result, call underpowered noise a
 winner, or generalize beyond the tested population.
 

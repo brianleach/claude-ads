@@ -25,6 +25,11 @@ For every optimization and reporting event, record:
 Do not send unnecessary personal or sensitive data. Hashing is not consent and
 does not make otherwise prohibited collection lawful.
 
+Advertising platforms generally do not sign business associate agreements, so for
+a HIPAA covered entity a conversion event sent from a patient-facing page can be
+an impermissible disclosure regardless of hashing or consent configuration. Route
+such cases to counsel before any tag, pixel, or server event is enabled.
+
 ## Platform evidence
 
 | Platform | Current first-party source | What it supports |

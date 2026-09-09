@@ -17,5 +17,8 @@ description: "Plan and review paid-media budgets, bidding, pacing, marginal retu
    guardrails, success measure, and rollback trigger.
 
 Rules such as 70/20/10, fixed CPA multiples, fixed budget-to-CPA ratios, and fixed
-percentage scaling are optional heuristics, never universal authorization.
+percentage scaling are optional heuristics, never universal authorization. When the
+operator names a split, label it a starting heuristic conditional on account
+evidence, test it against margin, marginal return, and platform minimum evidence,
+and never adopt it as the frame for the plan.
 

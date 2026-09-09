@@ -43,7 +43,8 @@ lookback is suitable for every conversion lag or business cycle.
 
 ## Error Handling
 
-Track which data fetches failed and why. Report as a G-SYS1 diagnostic:
+Track which data fetches failed and why. Report as a data-fetch diagnostic in
+`missing_inputs`:
 - List all failed data sources with error messages
 - Provide per-check context on which checks were skipped due to missing data
 - Never silently skip checks; always explain why data is unavailable

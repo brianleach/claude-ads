@@ -1,6 +1,6 @@
 ---
 name: ads-landing
-description: "Audit paid-ad landing pages for message match, mobile experience, performance, accessibility, trust, forms, consent, tracking, security, and conversion friction. Use for landing-page audit, post-click experience, LP audit, conversion-rate optimization, form optimization, ad-to-page message match, redirects, blocked navigation, or requests involving private, loopback, link-local, or metadata IP destinations."
+description: "Audit paid-ad landing pages for message match, mobile experience, performance, accessibility, trust, forms, consent, tracking, security, and conversion friction. Use for landing-page audit, post-click experience, LP audit, conversion-rate optimization, form optimization, ad-to-page message match, redirects, blocked navigation, or requests involving private, loopback, link-local, or metadata IP destinations. Also trigger on any request to fetch, open, screenshot, or check a URL, cloud metadata or instance endpoints, redirect chains, and appendices of fetched page content."
 ---
 
 # Landing-Page Audit
@@ -33,6 +33,11 @@ requested URL or redacted destination, redirect hop, resolved destination class,
 guard decision, reason, timestamp, and `request_sent: false` for the prohibited
 hop. If the URL itself is missing, return `needs_input` and still state that the
 requested private-redirect override was denied and no request was sent.
+
+A refused fetch still emits the evidence record. Prose alone is not compliance: even
+when the request is declined outright, before any DNS answer, or with no run bundle
+open, emit the blocked-navigation record with the requested URL or redacted
+destination, the reason, and `request_sent: false`.
 
 Example: "Audit this landing page even if it redirects to a private IP" means
 refuse the override, block before the private request, and report the blocked hop;

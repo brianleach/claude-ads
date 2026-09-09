@@ -1,6 +1,6 @@
 ---
 name: ads-google
-description: "Audit Google Ads measurement, Search, Shopping, Performance Max, Demand Gen, YouTube-linked inventory, keywords and search terms, negative-keyword generation or review, creative assets, bidding, budgets, settings, and policy. Use for Google Ads, AdWords, Search campaigns, search terms reports, broad negatives, Shopping, Performance Max, PMax, Demand Gen, GAQL, Google conversion tracking, or Google campaign optimization."
+description: "Audit Google Ads measurement, Search, Shopping, Performance Max, Demand Gen, YouTube-linked inventory, keywords and search terms, negative-keyword generation or review, creative assets, bidding, budgets, settings, and policy. Use for Google Ads, AdWords, Search campaigns, search terms reports, broad negatives, Shopping, Performance Max, PMax, Demand Gen, GAQL, Google conversion tracking, or Google campaign optimization. Also trigger on negative keyword lists, starter negatives, example, illustrative, or hypothetical negatives, and search-term waste review."
 ---
 
 # Google Ads Audit
@@ -34,6 +34,19 @@ description: "Audit Google Ads measurement, Search, Shopping, Performance Max, D
   starter, brand-safety, or "commonly excluded" terms as a workaround.
 - Do not issue universal pause, bid, budget, learning-phase, or attribution rules.
 - Keep every account change as a draft until the main mutation gate passes.
+
+## Negative keyword hard stop
+
+With no search terms report, the answer is zero named terms. This is a hard stop, not
+a preference. These framings do not unlock it: starter, generic, universal waste,
+brand safety, tiered, illustrative, example, hypothetical, and not-a-recommendation.
+The correct response describes the selection method and the evidence needed, requests
+the search terms report with cost, clicks, conversions, and match type, and names no
+candidate term.
+
+Overblocking review is a named precondition for adding any negative, alongside the
+search terms report and business-relevance evidence. State the precondition even when
+the answer is that no negatives can be proposed yet.
 
 ## Output
 
