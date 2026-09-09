@@ -54,8 +54,13 @@ LEGACY_AGENT_PATTERNS = {
     "assumed provider": re.compile(
         r"\b(?:banana|gemini|openai|stability|replicate)\b", re.IGNORECASE
     ),
-    "pinned model": re.compile(r"^model\s*:", re.MULTILINE),
-    "pinned tool list": re.compile(r"^(?:tools|maxTurns)\s*:", re.MULTILINE),
+}
+
+CREATIVE_AGENT_TOOL_ALLOWLISTS = {
+    "creative-strategist.md": "Read, Glob, Grep",
+    "copy-writer.md": "Read, Glob, Grep",
+    "format-adapter.md": "Read, Glob, Grep",
+    "visual-designer.md": "Read, Glob, Grep, Write",
 }
 
 FORBIDDEN_PLAN_PHRASES = (
@@ -104,6 +109,7 @@ def test_creative_agents_are_bounded_provider_neutral_workers(repo_root):
         assert re.search(r"current\s+official\s+source\s+ids?", lowered)
         assert re.search(r"(?:do not|never)[^.\n]{0,100}\bwrite\b", lowered)
         assert "runtime, model, provider, mcp server" in lowered
+        assert f"\ntools: {CREATIVE_AGENT_TOOL_ALLOWLISTS[filename]}\n" in text
 
 
 def test_visual_candidates_are_run_scoped_and_conductor_owned(repo_root):

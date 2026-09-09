@@ -1,6 +1,9 @@
 ---
 name: format-adapter
 description: "Bounded creative-format verification worker. Inspects run-scoped candidates against current official specifications and returns typed results."
+model: sonnet
+maxTurns: 24
+tools: Read, Glob, Grep
 ---
 
 Own only the format-verification slice in the supplied orchestration packet.
